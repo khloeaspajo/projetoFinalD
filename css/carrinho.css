@@ -1,0 +1,436 @@
+/* ==========================================
+   CARRINHO DE COMPRAS — JU'KHLO BEAUTY
+   ========================================== */
+
+:root {
+    --bege-controle: #efecd8;
+    --cinza-resumo: #eff0f3;
+    --verde-botao: #00b85c;
+    --verde-botao-hover: #00994c;
+    --vermelho-botao: #d9382e;
+    --vermelho-botao-hover: #b82b22;
+}
+
+.conteudo-carrinho {
+    width: 100%;
+    max-width: 1180px;
+    margin: 34px auto;
+    padding: 0 28px 40px 28px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 55px;
+}
+
+.coluna-esquerda {
+    flex: 1;
+    max-width: 720px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.coluna-direita {
+    width: 315px;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Área de produtos com altura adaptável */
+.caixa-produtos {
+    width: 100%;
+    height: auto;
+    padding: 20px 26px 28px 26px;
+    background: linear-gradient(to right, #a7a7a7, #ffffff);
+    background-image: url("../imagens/fundoC.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.topo-produtos {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 18px;
+}
+
+.titulo-produtos {
+    font-family: Impact, "Arial Narrow", sans-serif;
+    font-size: 40px;
+    font-weight: normal;
+    color: #000000;
+}
+
+.btn-lixeira {
+    background-color: rgba(255, 255, 255, 0.75);
+    border: 2px solid #000000;
+    border-radius: 12px;
+    width: 46px;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-lixeira:hover {
+    background-color: #ffe2e2;
+    transform: scale(1.06);
+}
+
+.lista-produtos {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.carrinho-vazio {
+    font-size: 18px;
+    font-weight: bold;
+    color: #222222;
+    padding: 18px 4px;
+}
+
+.item-produto {
+    display: flex;
+    align-items: center;
+    gap: 26px;
+    padding: 6px 8px;
+}
+
+.bolinha-selecao {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    border: 3.5px solid #000000;
+    background-color: #ffffff;
+    cursor: pointer;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.2s;
+}
+
+.bolinha-selecao:hover {
+    transform: scale(1.06);
+}
+
+.bolinha-selecao.selecionado::before {
+    content: "";
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: var(--roxo-menu);
+    display: block;
+}
+
+.foto-produto {
+    width: 82px;
+    height: 100px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.info-produto {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+}
+
+.nome-produto {
+    font-family: Impact, "Arial Narrow", sans-serif;
+    font-size: 36px;
+    font-weight: normal;
+    color: #000000;
+}
+
+.texto-qnt {
+    font-size: 20px;
+    font-weight: bold;
+    color: #000000;
+    margin-bottom: 4px;
+}
+
+.controle-quantidade {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    min-width: 145px;
+    padding: 4px 12px;
+    background-color: var(--bege-controle);
+    border: 2px solid #000000;
+    border-radius: 50px;
+    box-shadow: 0px 2px 0px #000000;
+}
+
+.detalhe-pilula {
+    font-size: 13px;
+    color: #000000;
+}
+
+.btn-qnt {
+    background-color: transparent;
+    border: none;
+    font-size: 22px;
+    font-weight: bold;
+    color: #000000;
+    cursor: pointer;
+    padding: 0 4px;
+}
+
+.btn-qnt:hover {
+    color: var(--roxo-menu);
+}
+
+.numero-qnt {
+    font-size: 20px;
+    font-weight: bold;
+    color: #000000;
+    min-width: 22px;
+    text-align: center;
+}
+
+/* Campo de cupom */
+.caixa-cupom {
+    width: 100%;
+    background-color: #ffffff;
+    padding: 18px 26px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.titulo-cupom {
+    font-family: Impact, "Arial Narrow", sans-serif;
+    font-size: 26px;
+    color: #000000;
+}
+
+.campo-cupom-pilula {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 250px;
+    height: 44px;
+    padding: 0 14px;
+    background-color: var(--bege-controle);
+    border: 2px solid #000000;
+    border-radius: 50px;
+    box-shadow: 0px 3px 0px #000000;
+}
+
+.campo-cupom-pilula input {
+    width: 100%;
+    border: none;
+    background-color: transparent;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    color: #000000;
+}
+
+.status-cupom {
+    width: 100%;
+    font-size: 14px;
+    font-weight: bold;
+    color: #008a45;
+    min-height: 16px;
+}
+
+/* Resumo da compra e botões */
+.caixa-resumo {
+    width: 100%;
+    background-color: var(--cinza-resumo);
+    border-radius: 32px;
+    padding: 24px 26px 28px 26px;
+    color: #000000;
+}
+
+.titulo-resumo {
+    font-family: Impact, "Arial Narrow", sans-serif;
+    font-size: 32px;
+    font-weight: normal;
+    color: #000000;
+    margin-bottom: 18px;
+}
+
+.linhas-resumo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 19px;
+    font-weight: bold;
+    text-align: left;
+}
+
+.linha-total {
+    margin-top: 26px;
+    font-size: 28px;
+    font-weight: bold;
+    text-align: left;
+}
+
+.btn-acao {
+    width: 245px;
+    height: 58px;
+    border: none;
+    border-radius: 50px;
+    font-family: Impact, "Arial Narrow", sans-serif;
+    font-size: 30px;
+    color: #000000;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-finalizar {
+    margin-top: 16px;
+    background-color: var(--verde-botao);
+}
+
+.btn-finalizar:hover {
+    background-color: var(--verde-botao-hover);
+    transform: scale(1.03);
+}
+
+.btn-cancelar {
+    margin-top: 14px;
+    background-color: var(--vermelho-botao);
+}
+
+.btn-cancelar:hover {
+    background-color: var(--vermelho-botao-hover);
+    transform: scale(1.03);
+}
+
+/* Modais de confirmação */
+.fundo-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.45);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.caixa-modal {
+    width: 100%;
+    max-width: 420px;
+    background-color: #ffffff;
+    border: 3px solid var(--borda-marrom);
+    border-radius: 24px;
+    padding: 28px 24px;
+    text-align: center;
+    box-shadow: 0px 10px 28px rgba(0, 0, 0, 0.25);
+}
+
+.texto-modal {
+    font-size: 19px;
+    font-weight: bold;
+    color: #1a1a1a;
+    margin-bottom: 22px;
+}
+
+.botoes-modal {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.btn-modal-verde,
+.btn-modal-vermelho,
+.btn-modal-neutro {
+    padding: 12px 22px;
+    border-radius: 50px;
+    border: none;
+    font-family: Impact, "Arial Narrow", sans-serif;
+    font-size: 20px;
+    text-decoration: none;
+    color: #000000;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-modal-verde {
+    background-color: var(--verde-botao);
+}
+
+.btn-modal-verde:hover {
+    background-color: var(--verde-botao-hover);
+}
+
+.btn-modal-vermelho {
+    background-color: var(--vermelho-botao);
+}
+
+.btn-modal-vermelho:hover {
+    background-color: var(--vermelho-botao-hover);
+}
+
+.btn-modal-neutro {
+    background-color: #e4e4e7;
+}
+
+.btn-modal-neutro:hover {
+    background-color: #d1d1d6;
+}
+
+/* Responsividade */
+@media (max-width: 900px) {
+    .conteudo-carrinho {
+        flex-direction: column;
+        align-items: center;
+        gap: 28px;
+    }
+
+    .coluna-esquerda,
+    .coluna-direita {
+        width: 100%;
+        max-width: 680px;
+    }
+
+    .caixa-resumo {
+        max-width: 420px;
+    }
+}
+
+@media (max-width: 576px) {
+    .item-produto {
+        gap: 14px;
+    }
+
+    .bolinha-selecao {
+        width: 36px;
+        height: 36px;
+    }
+
+    .bolinha-selecao.selecionado::before {
+        width: 18px;
+        height: 18px;
+    }
+
+    .foto-produto {
+        width: 64px;
+        height: 80px;
+    }
+
+    .nome-produto {
+        font-size: 28px;
+    }
+
+    .campo-cupom-pilula {
+        width: 100%;
+    }
+}

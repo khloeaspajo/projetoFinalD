@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ju'Khlo Beauty - Administração</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+
+    <header class="barra-topo">
+        <a href="inicio.html" class="link-logo">
+            <img src="imagens/logo.jpg" alt="Ju'Khlo Beauty" class="logo-marca">
+        </a>
+
+        <div class="barra-pesquisa">
+            <span class="icone-lupa">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#000000" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="7"></circle>
+                    <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
+                </svg>
+            </span>
+
+            <input type="text" id="campoPesquisa">
+
+            <button type="button" id="btnLimparPesquisa" class="btn-limpar">&times;</button>
+        </div>
+
+        <nav class="menu-navegacao">
+            <a href="produtos.html" class="link-nav">PRODUTOS</a>
+            <a href="carrinho.html" class="link-nav">CARRINHO</a>
+        </nav>
+    </header>
+
+    <main class="conteudo-admin">
+        <section class="caixa-produtos-admin">
+            <div class="topo-admin-produtos">
+                <h1 class="titulo-admin-produtos">PRODUTOS:</h1>
+                <a href="editarProdutos.html" class="btn-editar-topo">Editar</a>
+            </div>
+
+            <div id="faixaProdutos" class="faixa-produtos"></div>
+        </section>
+
+        <section class="caixa-adicionar-produto">
+            <h2 class="titulo-adicionar">ADICIONAR PRODUTO:</h2>
+
+            <form id="formAdicionarProduto" class="corpo-adicionar">
+                <div class="campos-adicionar">
+                    <div class="linha-campo">
+                        <label for="novoNome" class="label-campo">NOME:</label>
+                        <input type="text" id="novoNome" class="input-campo" placeholder="Ex.: Batom Rosé" required>
+                    </div>
+
+                    <div class="linha-campo">
+                        <label for="novoPreco" class="label-campo">PREÇO:</label>
+                        <input type="text" id="novoPreco" class="input-campo" placeholder="Ex.: 59,90" required>
+                    </div>
+
+                    <div class="linha-campo">
+                        <label for="novaQuantidade" class="label-campo">QUANTIDADE:</label>
+                        <input type="number" id="novaQuantidade" class="input-campo" min="1" placeholder="Ex.: 10" required>
+                    </div>
+
+                    <div class="linha-campo">
+                        <label for="novaImagem" class="label-campo">IMAGEM:</label>
+                        <input type="text" id="novaImagem" class="input-campo" placeholder="Ex.: imagens/gloss.png">
+                    </div>
+                </div>
+
+                <div class="area-botao-postar">
+                    <button type="submit" class="btn-postar">POSTAR</button>
+                </div>
+            </form>
+
+            <p id="mensagemAdmin" class="mensagem-admin"></p>
+        </section>
+    </main>
+
+    <script src="js/script.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+</html>

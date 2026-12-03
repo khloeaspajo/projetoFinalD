@@ -1,0 +1,283 @@
+/* ==========================================
+   DETALHES DO PRODUTO — JU'KHLO BEAUTY
+   ========================================== */
+
+.conteudo-produto {
+    width: 100%;
+    max-width: 1220px;
+    margin: 26px auto 38px auto;
+    padding: 0 28px;
+}
+
+.area-principal-produto {
+    display: flex;
+    align-items: stretch;
+    gap: 22px;
+    margin-bottom: 18px;
+}
+
+/* Área esquerda: foto do produto */
+.caixa-foto-produto {
+    width: 360px;
+    min-height: 365px;
+    flex-shrink: 0;
+    border-radius: 36px;
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(to right, #a7a7a7, #ffffff);
+    background-image: url("../imagens/fundoC.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.caixa-foto-produto img {
+    max-width: 100%;
+    max-height: 305px;
+    object-fit: contain;
+    display: block;
+}
+
+/* Área direita: nome + preços e compra */
+.coluna-info-produto {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.caixa-nome-produto {
+    background-color: #ffffff;
+    padding: 20px 26px;
+}
+
+.nome-detalhe {
+    font-size: 32px;
+    font-weight: bold;
+    color: #000000;
+    text-align: left;
+}
+
+.caixa-compra-produto {
+    background-color: #ffffff;
+    padding: 24px 28px 20px 28px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 18px;
+}
+
+.bloco-precos {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.linha-preco-atual {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.tag-desconto {
+    font-size: 30px;
+    font-weight: bold;
+    color: #d9382e;
+}
+
+.preco-atual {
+    font-size: 32px;
+    font-weight: bold;
+    color: #000000;
+}
+
+.linha-preco-original {
+    font-size: 28px;
+    font-weight: bold;
+    color: #000000;
+    padding-left: 10px;
+}
+
+.linha-acao-compra {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.texto-parcelamento {
+    font-size: 16px;
+    color: #00a859;
+    text-align: center;
+}
+
+.btn-adicionar-carrinho {
+    background-color: #00b85c;
+    color: #000000;
+    border: none;
+    border-radius: 50px;
+    padding: 12px 26px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-adicionar-carrinho:hover {
+    background-color: #00994c;
+    transform: scale(1.03);
+}
+
+.icone-btn-carrinho {
+    width: 48px;
+    height: auto;
+    display: block;
+}
+
+.texto-btn-carrinho {
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+    color: #000000;
+}
+
+.contador-btn-carrinho {
+    font-size: 36px;
+    font-weight: bold;
+    color: #000000;
+}
+
+.mensagem-adicionado {
+    font-size: 16px;
+    font-weight: bold;
+    color: #008a45;
+    text-align: right;
+    min-height: 20px;
+}
+
+/* Área de avaliações */
+.caixa-avaliacoes {
+    width: 100%;
+    background-color: #ffffff;
+    padding: 16px 24px 22px 24px;
+}
+
+.titulo-avaliacoes {
+    font-size: 28px;
+    font-weight: bold;
+    color: #000000;
+    margin-bottom: 14px;
+}
+
+.lista-avaliacoes {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.item-avaliacao {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.icone-usuario {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.conteudo-avaliacao {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.nome-avaliador {
+    font-size: 22px;
+    font-weight: bold;
+    color: #000000;
+}
+
+.linha-comentario {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.estrelas {
+    color: #f5c518;
+    font-size: 24px;
+}
+
+.texto-comentario {
+    font-size: 16px;
+    color: #1a1a1a;
+}
+
+/* Responsividade */
+@media (max-width: 900px) {
+    .area-principal-produto {
+        flex-direction: column;
+    }
+
+    .caixa-foto-produto {
+        width: 100%;
+        min-height: 290px;
+    }
+
+    .linha-acao-compra {
+        justify-content: center;
+    }
+
+    .mensagem-adicionado {
+        text-align: center;
+    }
+}
+
+@media (max-width: 576px) {
+    .conteudo-produto {
+        padding: 0 16px;
+    }
+
+    .nome-detalhe {
+        font-size: 25px;
+    }
+
+    .tag-desconto,
+    .preco-atual {
+        font-size: 26px;
+    }
+
+    .linha-preco-original {
+        font-size: 22px;
+    }
+
+    .btn-adicionar-carrinho {
+        width: 100%;
+        padding: 12px 18px;
+        gap: 10px;
+    }
+
+    .icone-btn-carrinho {
+        width: 36px;
+    }
+
+    .texto-btn-carrinho {
+        font-size: 18px;
+    }
+
+    .contador-btn-carrinho {
+        font-size: 28px;
+    }
+}

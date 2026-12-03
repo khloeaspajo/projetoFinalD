@@ -1,0 +1,300 @@
+/* ==========================================
+   ESTILOS GERAIS — JU'KHLO BEAUTY
+   (Reset, Variáveis, Barra Superior e Login/Cadastro)
+   ========================================== */
+
+:root {
+    --fundo-rosa: #eebec8;
+    --bege-card: #f6e4cf;
+    --bege-login: #f4dfca;
+    --campo-login: #fbf2e8;
+    --borda-marrom: #9b5b36;
+    --marrom-escuro: #7d4526;
+    --roxo-menu: #6a285d;
+    --roxo-menu-hover: #46153d;
+    --texto-padrao: #5c174f;
+    --seta-rosa: #e9a3b5;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: var(--fundo-rosa);
+    color: var(--texto-padrao);
+    min-height: 100vh;
+}
+
+/* ==========================================
+   BARRA SUPERIOR DE NAVEGAÇÃO (PÁGINAS DA LOJA)
+   ========================================== */
+
+.barra-topo {
+    width: 100%;
+    min-height: 82px;
+    padding: 10px 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    background-image: url("../imagens/fundoBarra.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.link-logo {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.logo-marca {
+    height: 60px;
+    width: auto;
+    display: block;
+    border-radius: 6px;
+}
+
+.barra-pesquisa {
+    flex: 1;
+    max-width: 520px;
+    height: 46px;
+    background-color: #ffffff;
+    border: 1.5px solid #000000;
+    border-radius: 10px;
+    padding: 0 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.icone-lupa {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.barra-pesquisa input {
+    width: 100%;
+    height: 100%;
+    border: none;
+    background-color: transparent;
+    font-size: 16px;
+    color: #000000;
+}
+
+.barra-pesquisa input:focus {
+    border: none;
+}
+
+.btn-limpar {
+    background-color: transparent;
+    border: none;
+    color: #000000;
+    font-size: 24px;
+    cursor: pointer;
+    padding: 0 4px;
+    flex-shrink: 0;
+}
+
+.menu-navegacao {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+    flex-shrink: 0;
+}
+
+.link-nav {
+    font-family: Impact, "Arial Narrow", sans-serif;
+    font-size: 38px;
+    text-decoration: none;
+    color: var(--roxo-menu);
+    text-shadow: 0px 0px 6px rgba(255, 255, 255, 0.75);
+    transition: 0.3s;
+}
+
+.link-nav:hover {
+    color: var(--roxo-menu-hover);
+    transform: scale(1.05);
+}
+
+/* ==========================================
+   TELA DE LOGIN E CADASTRO
+   ========================================== */
+
+.pagina-login {
+    background-image: url("../imagens/fundoA.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+
+.login-area {
+    display: flex;
+    min-height: 100vh;
+}
+
+.lado-esquerdo {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.caixa-login {
+    width: 100%;
+    max-width: 430px;
+    background-color: var(--bege-login);
+    border: 7px solid var(--borda-marrom);
+    border-radius: 35px;
+    padding: 35px;
+    box-shadow: 0px 10px 25px rgba(72, 34, 18, 0.2);
+}
+
+.caixa-cadastro {
+    padding: 28px 35px;
+}
+
+.caixa-login h1 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.subtitulo {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.caixa-login label {
+    display: block;
+    margin: 12px 0 6px 0;
+    color: var(--borda-marrom);
+}
+
+.caixa-login input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #b78b70;
+    border-radius: 7px;
+    background-color: var(--campo-login);
+    font-size: 15px;
+}
+
+.caixa-login input:focus {
+    border: 2px solid var(--borda-marrom);
+}
+
+.caixa-login button {
+    width: 100%;
+    margin-top: 18px;
+    padding: 12px;
+    background-color: var(--borda-marrom);
+    color: #ffffff;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.caixa-login button:hover {
+    background-color: var(--marrom-escuro);
+}
+
+.link-login {
+    text-align: center;
+    margin-top: 18px;
+}
+
+.link-login a {
+    color: var(--borda-marrom);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.link-login a:hover {
+    color: var(--marrom-escuro);
+    text-decoration: underline;
+}
+
+.mensagem-form {
+    color: #a52222;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.imagem-marca {
+    width: 50%;
+    height: 100vh;
+}
+
+.imagem-marca img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+/* ==========================================
+   RESPONSIVIDADE (BARRA E LOGIN)
+   ========================================== */
+
+@media (max-width: 900px) {
+    .barra-topo {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+        padding: 12px 18px;
+    }
+
+    .barra-pesquisa {
+        order: 3;
+        min-width: 100%;
+    }
+
+    .link-nav {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 650px) {
+    .login-area {
+        flex-direction: column-reverse;
+    }
+
+    .lado-esquerdo,
+    .imagem-marca {
+        width: 100%;
+    }
+
+    .lado-esquerdo {
+        padding: 25px 16px;
+    }
+
+    .imagem-marca {
+        height: 35vh;
+    }
+
+    .caixa-login {
+        padding: 28px 22px;
+        border-radius: 25px;
+    }
+
+    .menu-navegacao {
+        gap: 20px;
+    }
+
+    .link-nav {
+        font-size: 26px;
+    }
+}

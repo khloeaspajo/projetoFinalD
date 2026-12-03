@@ -1,0 +1,246 @@
+/* ==========================================
+   ADMINISTRAÇÃO DE PRODUTOS — JU'KHLO BEAUTY
+   ========================================== */
+
+body {
+    overflow-x: hidden;
+}
+
+.conteudo-admin {
+    width: 100%;
+    padding: 20px 14px 36px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* Área superior: produtos cadastrados */
+.caixa-produtos-admin {
+    width: 100%;
+    padding: 14px 18px 18px 18px;
+    background: linear-gradient(to right, #f9f2b8, #f7d5ce, #f9a5e6);
+    background-image: url("../imagens/fundoB.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.topo-admin-produtos {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 12px;
+}
+
+.titulo-admin-produtos {
+    font-family: Impact, "Arial Narrow", sans-serif;
+    font-size: 34px;
+    font-weight: normal;
+    color: #000000;
+}
+
+.btn-editar-topo {
+    background-color: #ff69c8;
+    color: #000000;
+    text-decoration: none;
+    font-size: 30px;
+    font-weight: bold;
+    padding: 8px 72px;
+    border-radius: 50px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn-editar-topo:hover {
+    background-color: #e84db0;
+    transform: scale(1.03);
+}
+
+/* Faixa horizontal com rolagem interna */
+.faixa-produtos {
+    width: 100%;
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    gap: 14px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 6px 4px 12px 4px;
+}
+
+.faixa-vazia {
+    font-size: 18px;
+    font-weight: bold;
+    color: #333333;
+    padding: 36px 12px;
+}
+
+.card-admin {
+    width: 126px;
+    height: 176px;
+    flex-shrink: 0;
+    background-color: var(--bege-card);
+    border: 3px solid var(--borda-marrom);
+    border-radius: 26px;
+    padding: 10px 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.img-card-admin {
+    width: 100%;
+    height: 112px;
+    object-fit: contain;
+    display: block;
+}
+
+.btn-excluir-card {
+    width: 100%;
+    background-color: #d9382e;
+    color: #000000;
+    border: none;
+    border-radius: 50px;
+    padding: 4px 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-excluir-card:hover {
+    background-color: #b82b22;
+    transform: scale(1.04);
+}
+
+/* Área inferior: adicionar produto */
+.caixa-adicionar-produto {
+    width: 65%;
+    min-width: 600px;
+    max-width: 820px;
+    background-color: #ffffff;
+    padding: 18px 26px 24px 20px;
+}
+
+.titulo-adicionar {
+    font-family: Impact, "Arial Narrow", sans-serif;
+    font-size: 34px;
+    font-weight: normal;
+    color: #6b3c75;
+    margin-bottom: 10px;
+}
+
+.corpo-adicionar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+}
+
+.campos-adicionar {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.linha-campo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.label-campo {
+    font-family: Impact, "Arial Narrow", sans-serif;
+    font-size: 30px;
+    color: #000000;
+}
+
+.input-campo {
+    flex: 1;
+    max-width: 290px;
+    height: 38px;
+    background-color: #cdd5de;
+    border: 2px solid transparent;
+    border-radius: 50px;
+    padding: 0 16px;
+    font-size: 16px;
+    color: #000000;
+}
+
+.input-campo:focus {
+    border: 2px solid #6b3c75;
+    background-color: #dde3ea;
+}
+
+.area-botao-postar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.btn-postar {
+    width: 164px;
+    height: 164px;
+    border-radius: 50%;
+    border: none;
+    background-color: #00b85c;
+    color: #000000;
+    font-family: Impact, "Arial Narrow", sans-serif;
+    font-size: 34px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-postar:hover {
+    background-color: #00994c;
+    transform: scale(1.05);
+}
+
+.mensagem-admin {
+    margin-top: 12px;
+    font-size: 15px;
+    font-weight: bold;
+    color: #008a45;
+    min-height: 18px;
+}
+
+/* Responsividade */
+@media (max-width: 900px) {
+    .caixa-adicionar-produto {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .btn-editar-topo {
+        font-size: 24px;
+        padding: 8px 40px;
+    }
+}
+
+@media (max-width: 650px) {
+    .corpo-adicionar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .linha-campo {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+    }
+
+    .input-campo {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .btn-postar {
+        width: 130px;
+        height: 130px;
+        font-size: 28px;
+    }
+}
