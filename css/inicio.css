@@ -4,10 +4,11 @@
 
 .conteudo-inicio {
     width: 100%;
-    padding: 20px 24px 32px 24px;
+    padding: 24px 24px 40px 24px;
     display: flex;
     flex-direction: column;
     align-items: center;
+    gap: 22px;
 }
 
 /* Área principal de anúncios */
@@ -17,18 +18,38 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 28px;
-    margin-bottom: 24px;
+    gap: 24px;
+}
+
+.bloco-central-anuncio {
+    width: 100%;
+    max-width: 680px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
 }
 
 .caixa-anuncio {
     width: 100%;
-    max-width: 680px;
     height: 382px;
-    border-radius: 18px;
+    border-radius: 22px;
+    border: 3px solid rgba(155, 91, 54, 0.45);
     overflow: hidden;
     background-color: #ffffff;
-    box-shadow: 0px 6px 18px rgba(92, 23, 79, 0.14);
+    box-shadow: 0px 10px 24px rgba(92, 23, 79, 0.18);
+    transition: 0.25s;
+}
+
+.caixa-anuncio:hover {
+    transform: translateY(-2px);
+    box-shadow: 0px 14px 28px rgba(92, 23, 79, 0.24);
+}
+
+.link-anuncio {
+    display: block;
+    width: 100%;
+    height: 100%;
 }
 
 .caixa-anuncio img {
@@ -38,27 +59,119 @@
     object-fit: cover;
 }
 
-.seta-anuncio {
-    width: 60px;
-    height: 60px;
+.barra-acao-anuncio {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+    padding: 0 4px;
+}
+
+.indicadores-anuncio {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.ponto-anuncio {
+    width: 12px;
+    height: 12px;
     border-radius: 50%;
-    border: none;
+    border: 2px solid var(--roxo-menu);
+    background-color: rgba(255, 255, 255, 0.85);
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.ponto-anuncio.ativo {
+    width: 28px;
+    border-radius: 12px;
+    background-color: var(--roxo-menu);
+}
+
+.btn-acao-anuncio {
+    background-color: var(--roxo-menu);
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 9px 22px;
+    border-radius: 50px;
+    box-shadow: 0px 4px 12px rgba(92, 23, 79, 0.24);
+    transition: 0.25s;
+}
+
+.btn-acao-anuncio:hover {
+    background-color: var(--roxo-menu-hover);
+    transform: translateY(-1px);
+}
+
+.seta-anuncio {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    border: 2px solid rgba(155, 91, 54, 0.3);
     background-color: #ffffff;
-    color: var(--seta-rosa);
-    font-size: 34px;
+    color: var(--roxo-menu);
+    font-size: 32px;
     font-weight: bold;
     display: flex;
     align-items: center;
     justify-content: center;
     cursor: pointer;
     flex-shrink: 0;
-    box-shadow: 0px 4px 10px rgba(92, 23, 79, 0.12);
-    transition: 0.3s;
+    box-shadow: 0px 6px 14px rgba(92, 23, 79, 0.16);
+    transition: 0.25s;
 }
 
 .seta-anuncio:hover {
     transform: scale(1.08);
-    color: var(--roxo-menu);
+    background-color: var(--bege-card);
+    color: var(--roxo-menu-hover);
+}
+
+/* Atalhos promocionais */
+.barra-atalhos-promo {
+    width: 100%;
+    max-width: 780px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.btn-atalho-promo {
+    background-color: var(--bege-card);
+    color: var(--texto-padrao);
+    border: 2px solid var(--borda-marrom);
+    border-radius: 50px;
+    padding: 9px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0px 3px 8px rgba(72, 34, 18, 0.12);
+    transition: 0.2s;
+}
+
+.btn-atalho-promo:hover {
+    background-color: var(--roxo-menu);
+    color: #ffffff;
+    border-color: var(--roxo-menu);
+    transform: translateY(-2px);
+}
+
+.btn-atalho-destaque {
+    background-color: var(--roxo-menu);
+    color: #ffffff;
+    border-color: var(--roxo-menu);
+}
+
+.btn-atalho-destaque:hover {
+    background-color: var(--roxo-menu-hover);
+    border-color: var(--roxo-menu-hover);
 }
 
 /* Cards informativos */
@@ -67,21 +180,30 @@
     justify-content: center;
     align-items: stretch;
     flex-wrap: wrap;
-    gap: 18px;
+    gap: 20px;
+    margin-top: 4px;
 }
 
 .card-beneficio {
-    width: 175px;
-    min-height: 215px;
+    width: 192px;
+    min-height: 222px;
     background-color: var(--bege-card);
     border: 3px solid var(--borda-marrom);
     border-radius: 26px;
-    padding: 14px 12px;
+    padding: 16px 14px;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: space-between;
     text-align: center;
+    text-decoration: none;
+    box-shadow: 0px 6px 16px rgba(72, 34, 18, 0.14);
+    transition: 0.25s;
+}
+
+.card-beneficio:hover {
+    transform: translateY(-4px);
+    box-shadow: 0px 10px 22px rgba(92, 23, 79, 0.2);
 }
 
 .titulo-card {
@@ -101,7 +223,8 @@
 .texto-card {
     font-family: Arial, sans-serif;
     font-size: 14px;
-    color: #1a1a1a;
+    color: #241820;
+    line-height: 1.35;
 }
 
 /* Responsividade */
@@ -126,8 +249,12 @@
         height: 200px;
     }
 
+    .barra-acao-anuncio {
+        justify-content: center;
+    }
+
     .card-beneficio {
-        width: 155px;
-        min-height: 195px;
+        width: 162px;
+        min-height: 200px;
     }
 }

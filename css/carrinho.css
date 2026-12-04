@@ -197,6 +197,40 @@
     text-align: center;
 }
 
+.mensagem-erro-carrinho {
+    background-color: #fde8e8;
+    color: #a52222;
+    border: 1.5px solid #d9382e;
+    border-radius: 12px;
+    padding: 10px 14px;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 14px;
+}
+
+.linha-controles-item {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.btn-remover-item {
+    background-color: #d9382e;
+    color: #ffffff;
+    border: none;
+    border-radius: 50px;
+    padding: 7px 14px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-remover-item:hover {
+    background-color: #b82b22;
+}
+
 /* Campo de cupom */
 .caixa-cupom {
     width: 100%;
