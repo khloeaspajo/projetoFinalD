@@ -1,6 +1,6 @@
 <?php
 session_start();
-include "conecta.php";
+include "includes\conecta.php";
 
 function buscarLinkProduto($conexao, $termo, $fallback) {
     $sql = "SELECT id FROM produtos WHERE nome LIKE ? ORDER BY id ASC LIMIT 1";

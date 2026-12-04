@@ -6,7 +6,7 @@ $servername = "localhost";
 $username = "root";
 $password = "";
 $dbname = "lulu";
-$porta = 3307;
+$porta = "3307";
 
 // Cria a conexão com o banco de dados MySQL (padrão XAMPP)
 $conexao = mysqli_connect($servername, $username, $password, $dbname, $porta);

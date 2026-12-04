@@ -11,7 +11,7 @@ if (isset($_SESSION["logado"]) && $_SESSION["logado"] === true && isset($_SESSIO
     exit;
 }
 
-include "conecta.php";
+include "includes\conecta.php";
 
 $mensagem = "";
 $usuarioDigitado = "";

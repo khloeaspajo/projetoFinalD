@@ -6,7 +6,7 @@ if (!isset($_SESSION["usuario_id"])) {
     exit;
 }
 
-include "conecta.php";
+include "includes\conecta.php";
 
 $usuarioId = (int)$_SESSION["usuario_id"];
 $isAdmin = isset($_SESSION["admin"]) && $_SESSION["admin"] === true;

@@ -1,6 +1,6 @@
 <?php
 session_start();
-include "conecta.php";
+include "includes\conecta.php";
 
 $busca = trim($_GET["busca"] ?? "");
 $filtro = trim($_GET["filtro"] ?? "");

@@ -10,7 +10,7 @@ if (!isset($_SESSION["logado"]) || $_SESSION["logado"] !== true || !isset($_SESS
     exit;
 }
 
-include "conecta.php";
+include "includes\conecta.php";
 
 function converterPreco($valorTexto) {
     $limpo = str_replace("R$", "", $valorTexto);

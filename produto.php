@@ -1,6 +1,6 @@
 <?php
 session_start();
-include "conecta.php";
+include "includes\conecta.php";
 
 function calcularDesconto($valor, $desconto) {
     return $valor - ($valor * $desconto / 100);
